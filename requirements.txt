@@ -1,0 +1,32 @@
+
+# Computer Vision
+opencv-python==4.8.1.78
+opencv-contrib-python==4.8.1.78
+
+# Hand tracking and pose detection
+mediapipe==0.10.7
+
+# Audio control (Windows)
+pycaw==20230407
+comtypes==1.2.0
+
+# Window management
+PyGetWindow==0.0.9
+pyautogui==0.9.54
+
+# Scientific computing
+numpy==1.24.3
+matplotlib==3.7.2
+
+# Jupyter notebook support
+ipykernel==6.25.2
+jupyter==1.0.0
+
+# Image processing utilities
+Pillow==10.0.1
+
+# Additional dependencies for pyautogui
+pywin32==306; sys_platform == "win32"
+pymsgbox==1.0.9
+pytweening==1.0.7
+pyscreeze==0.1.29
